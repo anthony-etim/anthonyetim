@@ -27,8 +27,8 @@ bio: My research interests include Machine Learning Security, Hardware Security 
 # Interests to show in About widget
 interests:
   - Hardware Security
+  - Quantum Computer Security
   - Machine Learning Security
-  - Quantum Error Correction
   - FPGA Security
 
 # Education to show in About widget
