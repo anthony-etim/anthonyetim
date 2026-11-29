@@ -42,3 +42,17 @@ projects:
     papers:
       - reference: /publication/hasp2026_2
         label: HASP 2026
+  - id: qce-fault-attacks
+    image:
+      filename: research/qce2026-fig2.png
+      caption: Fault injection evaluation setup · Fig. 2
+      source: https://arxiv.org/html/2512.20077v2#S2.F2
+      alt: Evaluation setup in which a control computer sends IQ data to a microcontroller board running the HERQULES or Deep Q model and receives inference results, while a ChipWhisperer-Husky, triggered by the board and controlled by the computer, injects voltage faults.
+    title: Fault Attacks on ML-based Quantum Control and Error Correction
+    description: >-
+      I presented the first analysis of how physical fault injection affects the machine learning models that discriminate qubit readouts and decode quantum error-correcting codes in quantum computer control stacks.
+      Using voltage glitching with an automated search over fault parameters, I localized successful faults to specific layers of a HERQULES network for 5-qubit readout error correction and a Deep Q-learning surface-code decoder.
+      A single glitch in the decoder's first convolutional layer or final layer reduced decoding accuracy from 100% to as low as 21.57%, and the resulting errors were structured rather than purely random.
+    papers:
+      - reference: /publication/qce2026
+        label: QCE 2026

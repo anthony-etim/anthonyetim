@@ -12,7 +12,7 @@
             <p class="research-paper-label">{{ .label }}{{ with $paper.Params.award }} <span class="research-award">{{ . }}</span>{{ end }}</p>
             <div class="research-links" role="group" aria-label="Resources for {{ $paper.Title }}">
               <a class="btn btn-outline-primary btn-sm" href="{{ $paper.RelPermalink }}">{{ .details_label | default "Paper details" }}</a>
-              {{ with $paper.Params.doi }}<a class="btn btn-outline-primary btn-sm" href="https://doi.org/{{ . }}" target="_blank" rel="noopener">DOI</a>{{ end }}
+              {{ with $paper.Params.doi }}<a class="btn btn-outline-primary btn-sm" href="https://doi.org/{{ . }}" target="_blank" rel="noopener">DOI</a>{{ else }}{{ with $paper.Params.url_pdf }}<a class="btn btn-outline-primary btn-sm" href="{{ . | relURL }}" target="_blank" rel="noopener">PDF</a>{{ end }}{{ end }}
               {{ range $paper.Params.links }}{{ if eq .name "arXiv" }}<a class="btn btn-outline-primary btn-sm" href="{{ .url }}" target="_blank" rel="noopener">arXiv</a>{{ end }}{{ end }}
               {{ with $paper.Params.url_code }}<a class="btn btn-outline-primary btn-sm" href="{{ . }}" target="_blank" rel="noopener">Code</a>{{ end }}
               {{ range $paper.Params.links }}{{ if eq .name "Demo" }}<a class="btn btn-outline-primary btn-sm" href="{{ .url }}" target="_blank" rel="noopener">Demo notebook</a>{{ end }}{{ end }}
