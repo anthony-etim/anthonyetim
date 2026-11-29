@@ -14,3 +14,31 @@ projects:
     papers:
       - reference: /publication/host2026
         label: HOST 2026 · Equal contribution
+  - id: on-device-lm
+    image:
+      filename: research/hasp2026-lm-fig1.png
+      caption: Fault injection experiment setup · Fig. 1
+      source: https://dl.acm.org/doi/full/10.1145/3857307.3857310
+      alt: Experiment setup in which a control computer sends input prompts to a microcontroller board running TinyLLM and reads back inference results, while a ChipWhisperer-Husky, triggered by the board and controlled by the computer, injects voltage faults.
+    title: Voltage Fault Injection Against On-Device Language Models
+    description: >-
+      Small transformer language models now run on microcontrollers, where an attacker with physical access can glitch the supply voltage during text generation.
+      On a transformer with a key-value cache running on an Arm Cortex-M4, I found glitch timings in every stage of the forward pass at which 43.0% to 99.7% of glitches cause an anomaly without a crash, and showed that a single glitch can change a later token.
+      A temporal-redundancy defense that recomputes each token detected every glitch that changed the output in 6,100 attempts, but at one MLP timing it also flagged nearly all glitches that left the output unchanged.
+    papers:
+      - reference: /publication/hasp2026_1
+        label: HASP 2026
+  - id: qec-decoder
+    image:
+      filename: research/hasp2026-qec-fig2.png
+      caption: Power side-channel evaluation setup · Fig. 2
+      source: https://dl.acm.org/doi/full/10.1145/3857307.3857309
+      alt: Evaluation setup in which a control computer sends syndromes to a microcontroller board running the Deep Q decoder, the board triggers a ChipWhisperer-Husky, and the Husky returns power traces to the computer.
+    title: Power Side-Channel Attacks on ML-based Quantum Error Correction Decoders
+    description: >-
+      Machine learning decoders for quantum error correction run in the classical control stack of fault-tolerant quantum computers, and I presented the first study of their physical power side channels.
+      From the power traces of a Deep Q-learning decoder for the distance-5 surface code, my classifiers recover which data qubit the decoder flagged with up to 83.2% accuracy across 25 classes (versus 4% by chance) and whether the error was Pauli X or Z with 84.6% accuracy.
+      An initial timing study shows that the duration of the first convolutional layer can also leak the code size the decoder was compiled for.
+    papers:
+      - reference: /publication/hasp2026_2
+        label: HASP 2026
