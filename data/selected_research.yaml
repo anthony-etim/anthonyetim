@@ -13,7 +13,7 @@ projects:
       To protect these models, we apply random self-reductions and majority voting to intermediate values.
     papers:
       - reference: /publication/host2026
-        label: HOST 2026 · Equal contribution
+        label: HOST 2026 
   - id: on-device-lm
     image:
       filename: research/hasp2026-lm-fig1.png
