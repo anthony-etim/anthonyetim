@@ -1,0 +1,16 @@
+projects:
+  - id: tinyml
+    image:
+      filename: research/host2026-fig1.png
+      caption: Fault injection hardware setups · Fig. 1
+      source: https://ieeexplore.ieee.org/document/11604834
+      alt: Fault injection setups for (a) voltage glitching and (b) electromagnetic fault injection on a Pinata board with an STM32F417IG microcontroller, (c) EM probe positions on the microcontroller package, and (d) ChipWhisperer-Husky voltage glitching of a SAM4S target.
+      wide: true # the figure is a 5.7:1 strip, so show it full width below the text instead of beside it
+    title: Fault Injection Attacks and Defenses for TinyML
+    description: >-
+      I study how physical fault injection disrupts machine learning inference on microcontrollers.
+      Using voltage glitching and electromagnetic fault injection, we identified attack settings that induce faults without triggering a reset, reduce the accuracy of all four TinyML models we evaluated, and in some cases make it feasible to force a predictable malicious output rather than a random error.
+      To protect these models, we apply random self-reductions and majority voting to intermediate values.
+    papers:
+      - reference: /publication/host2026
+        label: HOST 2026 · Equal contribution
