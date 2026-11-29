@@ -81,6 +81,11 @@ email: 'anthony.etim@yale.edu'
 highlight_name: true
 ---
 
-Anthony Etim is a sixth year Ph.D. student at Yale University advised by Professor [Jakub Szefer](https://caslab.io/jakub/) at Northwestern University. His research interests lie in hardware security and machine learning security, as well as attacks and defenses in machine learning accelerators and algorithms to exploit vulnerabilities and leak sensitive information.
+Hi! I'm Anthony Etim, a sixth year Ph.D. student at Yale University advised by Professor [Jakub Szefer](https://caslab.io/jakub/) at Northwestern University.
+
+My research interests lie in hardware security and machine learning security, specifically physical attacks such as side channels, covert channels and fault injection on machine learning accelerators and algorithms, and defenses against them. My PhD thesis, Physical Attacks and Countermeasures Across Cloud, Embedded, and Quantum Computing Platforms, shows how these attacks leak sensitive information and corrupt machine learning on shared cloud FPGAs, embedded devices and the controllers of quantum computers, and develops implementation-agnostic countermeasures.
+
+ <!-- My research interests lie in hardware security and machine learning security, as well as attacks and defenses in machine learning accelerators and algorithms to exploit vulnerabilities and leak sensitive information. -->
+This site shares my research, publications, and open-source projects. Thanks for visiting my website! Feel free to [reach out](mailto:anthony.etim@yale.edu) if you’d like to exchange ideas, ask a question, or just say hello.
 <!-- Computer architecture and Security, especially focusing on cloud infrastructures and the security of FPGA-accelerated cloud environments by evaluating and defending various types of side channels and covert channels, as well as how to enable secure multi-tenant Cloud FPGAs. -->
 {style="text-align: justify;"}
