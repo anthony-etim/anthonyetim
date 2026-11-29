@@ -176,6 +176,8 @@ sections:
     id: talks
     content:
       title: Talks
+      archive:
+        text: See all talks
       filters:
         folders:
           - event
