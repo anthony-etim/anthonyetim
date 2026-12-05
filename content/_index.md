@@ -96,12 +96,12 @@ sections:
           #     * Modelling
           #     * Deploying
           description: |2-
-              Research Asistant:
+              Research Assistant:
               * Member of [Computer Architecture and Security (CASLAB) Lab.](https://caslab.io/)
 
-              Teaching Asistant:
-              * EENG 200--Introduction to Electronics (Jung Han)
-              * EENG 201--Introduction to Computer Engineering (Jakub Szefer)
+              Teaching Assistant:
+              * EENG 200--Introduction to Electronics ([Jung Han](https://engineering.yale.edu/research-and-faculty/faculty-directory/jung-han))
+              * EENG 201--Introduction to Computer Engineering ([Jakub Szefer](https://caslab.io/jakub/))
 
         - title: Undergraduate Research Assistant
           company: Villanova University
