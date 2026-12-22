@@ -188,6 +188,8 @@ sections:
     id: service
     content:
       title: Academic Service
+      # Show every service entry on the homepage (0 = no limit).
+      count: 0
       filters:
         folders:
           - service
